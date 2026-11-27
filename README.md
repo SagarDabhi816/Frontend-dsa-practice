@@ -8,7 +8,7 @@
 | Completed | 0 |
 | Not completed | 100 |
 | Daily target | 2 problems |
-| Daily study time | 1 hour |
+
 
 > Update the status and completed count whenever a problem is solved. Use the description column to write your own short explanation after solving each problem.
 
