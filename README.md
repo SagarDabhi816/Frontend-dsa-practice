@@ -5,19 +5,18 @@
 | Metric | Progress |
 |---|---:|
 | Total problems | 100 |
-| Completed | 0 |
-| Not completed | 100 |
-| Daily target | 2 problems |
+| Completed | 2 |
+| Not completed | 98 |
+| Daily target | 1 or 2 problems |
 
 
-> Update the status and completed count whenever a problem is solved. Use the description column to write your own short explanation after solving each problem.
-
+> Update the status and completed count whenever a problem is solved. 
 ## Problem Tracker
 
-| # | Problem | Status | My Description / Notes |
-|---:|---|---|---|
-| 1 | Given a string, return the first character that does not repeat anywhere else in the string. | Not completed | |
-| 2 | Rotate an array to the right by k positions without using any extra array. | Not completed | |
+| # | Problem | Status |
+|---:|---|---|
+| 1 | Given a string, return the first character that does not repeat anywhere else in the string. |  Completed | 
+| 2 | Rotate an array to the right by k positions without using any extra array. | Completed | 
 | 3 | Find the longest substring in a string that contains no repeating characters. | Not completed | |
 | 4 | Given an array of numbers, move all zero values to the end while keeping non-zero values in the same relative order. | Not completed | |
 | 5 | Determine whether two strings are anagrams by comparing character frequencies. | Not completed | |
