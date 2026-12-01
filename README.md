@@ -5,8 +5,8 @@
 | Metric | Progress |
 |---|---:|
 | Total problems | 100 |
-| Completed | 2 |
-| Not completed | 98 |
+| Completed | 3 |
+| Not completed | 97 |
 | Daily target | 1 or 2 problems |
 
 
@@ -17,7 +17,7 @@
 |---:|---|---|
 | 1 | Given a string, return the first character that does not repeat anywhere else in the string. |  Completed | 
 | 2 | Rotate an array to the right by k positions without using any extra array. | Completed | 
-| 3 | Find the longest substring in a string that contains no repeating characters. | Not completed | |
+| 3 | Find the longest substring in a string that contains no repeating characters. |  Completed | |
 | 4 | Given an array of numbers, move all zero values to the end while keeping non-zero values in the same relative order. | Not completed | |
 | 5 | Determine whether two strings are anagrams by comparing character frequencies. | Not completed | |
 | 6 | Given an array of integers, return the index of the second highest number. | Not completed | |
