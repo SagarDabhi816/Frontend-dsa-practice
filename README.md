@@ -5,8 +5,8 @@
 | Metric | Progress |
 |---|---:|
 | Total problems | 100 |
-| Completed | 6 |
-| Not completed | 94 |
+| Completed | 7 |
+| Not completed | 93 |
 | Daily target | 1 or 2 problems |
 
 
@@ -21,7 +21,7 @@
 | 4 | Given an array of numbers, move all zero values to the end while keeping non-zero values in the same relative order. | Completed | |
 | 5 | Determine whether two strings are anagrams by comparing character frequencies. | Completed | |
 | 6 | Given an array of integers, return the index of the second highest number. | Completed | |
-| 7 | Remove duplicate characters from a string while preserving the order of first appearance. | Not completed | |
+| 7 | Remove duplicate characters from a string while preserving the order of first appearance. | Completed | |
 | 8 | Return the maximum sum of any contiguous subarray. | Not completed | |
 | 9 | Reverse the order of words in a sentence without using built-in split(). | Not completed | |
 | 10 | From an array of integers, return all unique pairs that sum to a target value. | Not completed | |
